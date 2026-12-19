@@ -1,0 +1,21 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#fff8e1}
+header{background:linear-gradient(135deg,#e65100,#ff6d00 50%,#ffc400);color:#fff;text-align:center;padding:24px 12px}
+header h1{margin:0;font-size:32px;color:#fffde7;text-shadow:2px 2px 4px #0006}
+header p{color:#fffde7;font-weight:bold}
+.banner{width:100%;max-width:900px;border-radius:16px;border:3px solid #fff;box-shadow:0 4px 14px #0005;margin-top:10px}
+nav{display:flex;gap:8px;padding:12px;position:sticky;top:0;background:#fff8e1;z-index:5}
+nav button{flex:1;border:2px solid #ff6d00;padding:13px 4px;border-radius:12px;background:#fff;color:#e65100;font-weight:bold;cursor:pointer}
+nav button.aktif{background:linear-gradient(90deg,#ff6d00,#ffc400);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:12px}
+.card{background:#fff;border:2px solid #ffc400;border-radius:16px;overflow:hidden;box-shadow:0 3px 10px #0002}
+.card img{width:100%;height:140px;object-fit:cover;background:#ffe082}
+.card div{padding:12px}
+.harga{color:#e65100;font-weight:bold;font-size:18px}
+.pesan{width:100%;border:0;background:linear-gradient(90deg,#e65100,#ff9800,#ffc400);color:#fff;padding:11px;border-radius:10px;font-weight:bold;cursor:pointer}
+.sembunyi{display:none}
+.box{margin:12px;background:#fff;padding:18px;border:2px solid #ffc400;border-radius:16px}
+input,textarea,select{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ff9800;border-radius:10px}
+.wa{display:block;text-align:center;background:#25D366;color:#fff;text-decoration:none;padding:14px;border-radius:12px;font-weight:bold;border:0;width:100%;cursor:pointer;font-size:16px}
+footer{background:linear-gradient(135deg,#e65100,#ff6d00 50%,#ffc400);color:#fff;text-align:center;padding:22px 12px;margin-top:20px}
+footer p{margin:6px 0}

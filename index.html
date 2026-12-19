@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KEDAI HABARING</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+<h1>🧡 KEDAI HABARING 💛</h1>
+<p>Makanan & Minuman Enak, Harga Bersahabat</p>
+<img class="banner" src="Makanan%20%26%20Minuman%20Segar_20261218_124949_0000.png" alt="Banner Kedai Habaring">
+</header>
+<nav>
+<button class="aktif" onclick="tampil('makanan',this)">🍢 Menu Makanan</button>
+<button onclick="tampil('minuman',this)">🥤 Menu Minuman</button>
+<button onclick="tampil('kontak',this)">📱 Kontak Admin</button>
+</nav>
+<main>
+<section id="makanan" class="grid"></section>
+<section id="minuman" class="grid sembunyi"></section>
+<section id="kontak" class="box sembunyi">
+<h2>Kontak Admin Kedai Habaring</h2>
+<p>Silakan hubungi admin untuk pemesanan.</p>
+<a class="wa" href="https://wa.me/6285823622184" target="_blank">Chat WhatsApp Admin</a>
+</section>
+<section id="formBox" class="box sembunyi">
+<h2>Form Pemesanan</h2>
+<label>Nama Produk yang Dipesan</label><input id="menu" readonly>
+<label>Harga</label><input id="harga" readonly>
+<div id="toppingBox" class="sembunyi">
+<label>Pilihan Topping</label>
+<select id="topping">
+<option>Keju</option>
+<option>Coklat</option>
+<option>Sereal</option>
+<option>Mesis Coklat</option>
+<option>Mesis Warna</option>
+<option>Oreo</option>
+<option>Cincau</option>
+</select>
+</div>
+<label>Jumlah</label><input id="jumlah" type="number" value="1" min="1" oninput="hitung()">
+<label>Ongkir</label>
+<select id="ongkir" onchange="hitung()">
+<option value="0">Ambil Sendiri - Rp0</option>
+<option value="2000">Dekat - Rp2.000</option>
+<option value="5000">Jauh - Rp5.000</option>
+</select>
+<label>Nama Lengkap</label><input id="nama" placeholder="Isi nama lengkap">
+<label>Nomor WA</label><input id="nowa" placeholder="Contoh: 08xxxxxxxxxx">
+<label>Alamat</label><textarea id="alamat" placeholder="Isi alamat lengkap"></textarea>
+<h3>Total Bayar: <span id="total">Rp0</span></h3>
+<button class="wa" onclick="kirim()">Kirim Pesanan ke WhatsApp Admin</button>
+</section>
+</main>
+<footer>
+<p><b>Alamat Kedai Habaring:</b><br>Jln. HM Arsyad KM. 12 Desa Bangkuang Makmur, Sampit, Kabupaten Kotawaringin Timur, Kalimantan Tengah</p>
+<p><b>Kontak:</b> 085823622184</p>
+<p>Dikembangkan oleh: <b>Kedai Habaring</b></p>
+</footer>
+<script src="script.js"></script>
+</body></html>
