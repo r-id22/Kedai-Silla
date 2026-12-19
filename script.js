@@ -49,13 +49,14 @@ if(!nama||!nowa||!alamat){alert("Lengkapi nama lengkap, nomor WA, dan alamat dul
 let ongkir=document.getElementById("ongkir");
 let teksTopping=pakaiTopping?"Topping: "+document.getElementById("topping").value+"\n":"";
 let teks=encodeURIComponent(
-"Halo Admin KEDAI HABARING, saya mau pesan:\n\n"+
+"Halo Admin KEDAI SILLA, saya mau pesan:\n\n"+
 "Nama Produk: "+document.getElementById("menu").value+"\n"+
 teksTopping+
 "Harga: "+rp(hargaPilih)+"\n"+
 "Jumlah: "+document.getElementById("jumlah").value+"\n"+
 "Ongkir: "+ongkir.options[ongkir.selectedIndex].text+"\n"+
-"Total Bayar: "+rp(hitung())+"\n\n"+
+"Total Bayar: "+rp(hitung())+"\n"+
+"Pembayaran: "+document.getElementById("bayar").value+"\n\n"+
 "Nama Lengkap: "+nama+"\n"+
 "Nomor WA: "+nowa+"\n"+
 "Alamat: "+alamat);
